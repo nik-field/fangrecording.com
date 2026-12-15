@@ -42,8 +42,6 @@ weight: 7
 
 • 1968 1265 Harmony Sovereign acoustic
 
-• 1969 Harmony Sovereign 1260 acoustic
-
 • late 50s Harmony Sovereign 1203
 
 • 1968 Gibson B-45 acoustic 12 string guitar
